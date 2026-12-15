@@ -2,3 +2,8 @@
 *.zip
 /backup_*/
 /config 2/
+*.gcode
+*.gco
+*.log
+logs.txt
+*.crdownload
